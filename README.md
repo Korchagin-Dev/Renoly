@@ -13,7 +13,8 @@
 <br>
 
 <!-- Добавьте скриншот приложения: положите файл в screenshots/overview.png -->
-<img width="619" height="200" alt="шрифт и стиль" src="https://github.com/user-attachments/assets/aea1d39f-11f5-4df7-b671-9caa904b2937" />
+<img width="1114" height="966" alt="Снимок экрана — 2026-12-06 в 21 15 31" src="https://github.com/user-attachments/assets/e02b8032-6daa-4b16-b3a3-56d5cb8f3c10" />
+
 
 
 </div>
